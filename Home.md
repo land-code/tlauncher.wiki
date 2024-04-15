@@ -26,7 +26,7 @@ Repetirás los pasos 3 y 4 cada vez que quieras jugar.
 
 1. Descarga el zip de: [github.com/land-code/tlauncher](https://github.com/land-code/tlauncher)
 
-![image](https://github.com/land-code/tlauncher/assets/86802432/8819ba65-b576-436e-bc24-b70a52e55f75
+![image](https://github.com/land-code/tlauncher/assets/86802432/8819ba65-b576-436e-bc24-b70a52e55f75)
 
 Te tiene que quedar así:
 
@@ -60,3 +60,33 @@ Te tiene que quedar así:
 
 9. Entra en .minecraft
 
+![image](https://github.com/land-code/tlauncher/assets/86802432/ea60528e-2708-4972-b2d6-8b29402116c6)
+
+10. Pega todo (`Ctrl + V`)
+
+## Descarga los mods
+
+
+1. Descarga el zip de: [github.com/land-code/pouland-5-mods](https://github.com/land-code/pouland-5-mods)
+
+![image](https://github.com/land-code/tlauncher/assets/86802432/8819ba65-b576-436e-bc24-b70a52e55f75)
+
+2. Extráelo igual que antes
+
+3. Entra en la carpeta que acabas de extraer (`pouland-5-mods-main`)
+
+4. Copia todos los archivos `.jar` que hay dentro
+
+5. Abre `Cartafol persoal` en el menú lateral izquierdo
+
+6. Entra de nuevo en la carpeta `.minecraft`
+
+7. Abre carpeta `mods` o créala si no existe (tres barras -> Novo cartafol)
+
+![image](https://github.com/land-code/tlauncher/assets/86802432/eff792cb-469b-43a4-b872-db4d35aeeb41)
+
+8. Pega todos los mods
+
+9. Abre TLauncher siguiendo los pasos 3 y 4 de `Instala Tlauncher` (cerca del principio de esta página)
+
+10. Pulsa `Jugar` y ya estaría todo
