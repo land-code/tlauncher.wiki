@@ -16,7 +16,7 @@ Te tiene que quedar así:
 
 ![image](https://github.com/land-code/tlauncher/assets/86802432/914e6351-69b7-428f-a17a-5590b9d59d30)
 
-4. Haz clic derecho sobre _TLauncher-2.899.jar_ y pulsa en _Abrir con Java_.
+4. Haz clic derecho sobre `TLauncher-2.899.jar` y pulsa en `Abrir con Java`.
 
 Repetirás los pasos 3 y 4 cada vez que quieras jugar.
 
@@ -24,7 +24,8 @@ Repetirás los pasos 3 y 4 cada vez que quieras jugar.
 
 ## Descargar las librerías faltantes
 
-1. Descarga el zip de: [github.com/land-code/tlauncher](https://github.com/land-code/tlauncher)
+1. Descarga el zip de: [github.com/land-code/tlauncher](https://github.com/land-code/tlauncher).
+Este tarda bastante en descarga, así que ten paciencia. Suele tardar entre 10-30 minutos
 
 ![image](https://github.com/land-code/tlauncher/assets/86802432/8819ba65-b576-436e-bc24-b70a52e55f75)
 
